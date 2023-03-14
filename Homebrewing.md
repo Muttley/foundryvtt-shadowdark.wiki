@@ -25,7 +25,7 @@ To create a custom talent:
 5. !important! Modify the "Effect Label" field to be named something else, See Figure 4
 6. Modify the "Effects" tab with any change you want to make (See [Foundry Docs](https://foundryvtt.com/article/active-effects/) for more information).
 
-![New Custom Talent](https://user-images.githubusercontent.com/105067023/225125478-19e510cc-b267-4f0e-b3ba-b27c4aa9d4b7.png)
+![New Custom Talent](https://user-images.githubusercontent.com/105067023/225126368-66bf4ce3-8f8a-49e1-a17c-1319fbe76a22.png)
 
 Figure 2
 
