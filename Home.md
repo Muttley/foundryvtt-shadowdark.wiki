@@ -75,6 +75,13 @@ mklink /d shadowdark <reposity_directory>\system
 ### Run Foundry VTT
 Once the above steps are completed you should be able to run Foundry VTT and create a new World for the Shadowdark as you would for any other system.
 
+## Development Workflow
+Within the repository you can run the following to compile the system and then watch files for changes:
+```
+npm run build:watch
+```
+This will allow you to make changes to the code within the repository and then just use `F5` to refresh Foundry and pick up the changes for testing.
+
 # Coding Style
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
 
