@@ -1,6 +1,6 @@
 Welcome to the foundryvtt-shadowdark wiki!
 
-## Setting up Your Development Environment
+# Setting up Your Development Environment
 
 The following software/versions are required for building and testing the system at the current time.
 
@@ -14,9 +14,9 @@ If you use the Visual Studio Code editor, a number of helpful extensions are rec
  - Prettier - Code formatter
  - Todo Tree
 
-### Installation
+## Installation
 
-## Coding Style
+# Coding Style
 
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
 
