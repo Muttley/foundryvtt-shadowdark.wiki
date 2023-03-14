@@ -1,5 +1,3 @@
-Welcome to the foundryvtt-shadowdark wiki!
-
 # Setting up Your Development Environment
 The following software/versions are required for building and testing the system at the current time.
 
