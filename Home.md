@@ -19,3 +19,13 @@ If you use the Visual Studio Code editor, a number of helpful extensions are rec
 ## Coding Style
 
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
+
+There are a few golden rules which should be adhered to:
+
+ - All files should be in UTF-8 format with LF end-of-lines
+ - Tabs are used for indentation
+ - Trailing whitespace should be trimmed before committing code
+
+Other than that, use your best judgement and try to make your code as easy to read as possible, with sensible variable names, etc.
+
+If you are a new developer, the [Code Complete](https://www.amazon.co.uk/Code-Complete-Practical-Handbook-Construction/dp/0735619670) book by Steve Mcconnell is an excellent starting place.
