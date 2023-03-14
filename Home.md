@@ -63,8 +63,16 @@ Change directory to the `systems` directory your Foundry VTT Data folder and cre
 ##### Linux or OS X
 ```
 cd <foundry_data_folder>/systems
-ln -s <repository_system_directory> shadowdark
+ln -s <repository_directory>/system shadowdark
 ```
+
+##### Windows
+```
+cd %localappdata%\FoundryVTT\Data\systems
+mklink /d shadowdark <reposity_directory>\system
+```
+
+Once these steps are done you should be able to run Foundry VTT and create a new World for the Shadowdark RPG as you would any other system.
 
 # Coding Style
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
