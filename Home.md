@@ -104,3 +104,7 @@ There are a few golden rules which should be adhered to:
 Other than that, use your best judgement and try to make your code as easy to read as possible, with sensible variable names, etc.
 
 If you are a new developer, the [Code Complete](https://www.amazon.co.uk/Code-Complete-Practical-Handbook-Construction/dp/0735619670) book by Steve Mcconnell is an excellent starting place.
+
+# Restrictions
+
+The use of AI to generate code or assets for contribution are not permitted under any circumstances.
