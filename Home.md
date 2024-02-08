@@ -107,4 +107,4 @@ If you are a new developer, the [Code Complete](https://www.amazon.co.uk/Code-Co
 
 # Restrictions
 
-The use of AI to generate code or assets for contribution are not permitted under any circumstances.
+The use of AI to generate code or assets for contribution is not permitted under any circumstances.
