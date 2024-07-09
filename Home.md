@@ -76,14 +76,7 @@ mklink /d shadowdark <reposity_directory>\system
 Once the above steps are completed you should be able to run Foundry VTT and create a new World for the Shadowdark as you would for any other system.
 
 Recommended modules for development:
-- Quench
 - Developer Mode
-
-#### Testing in Foundry
-Installing the Quench module will get you access to the tests written for the system. It is recommended that you run at least up to the Sheet level tests at every refresh and the full test suite before submitting a Pull Request for the system. The Quench settings can be set to run at every startup.
-
-Recommended Quench Preselection Filters:
-`shadowdark.dice.**,shadowdark.documents.**,shadowdark.chat.**`
 
 ## Development Workflow
 Within the repository you can run the following to compile the system and then watch files for changes:
