@@ -1,6 +1,12 @@
 # Actor Data
 ## Player Data Model
 
+`system.abilities.<str|dex|con|int|wis|cha>.base`: *int*
+
+`system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
+
+`system.abilities.<str|dex|con|int|wis|cha>.value`: *int*
+
 `system.ancestry`: *uuid*
 
 `system.attributes.hp.base`: *int*
@@ -35,8 +41,25 @@
 
 `system.slots`: *int*
 
-## Active Effects Key for Bonuses
-Bonuses are static modifiers to core stats. Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number. ie __@level.value__ or __@attributes.con.value + 1__
+
+## NPC Data Model
+
+`system.abilities.<str|dex|con|int|wis|cha>.base`: *int*
+
+`system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
+
+`system.abilities.<str|dex|con|int|wis|cha>.value`: *int*
+
+`system.attributes.hp.max`: *int*
+
+`system.attributes.hp.value`: *int*
+
+`system.attributes.ac.value`: *int*
+
+
+
+## Bonus Active Effects Keys
+Bonuses are static modifiers to core stats. Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number. ie __@level.value + 1__
 
 `system.bonus.attribute.str` *int*
 
@@ -58,8 +81,11 @@ Bonuses are static modifiers to core stats. Formulas can be used as bonuses valu
 
 
 # Rolling
-## Active Effects Keys for rolls
-Rolling active effect modifiers apply when making a roll. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name, or only when using the item where the effect is defined.
+
+## Roll Data
+
+## Roll Active Effects Keys
+Rolling active effect modifiers apply only when making a roll. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name, or only when using the item where the effect is defined (this). strings can contain full roll formulas, but ints can only use deterministic roll formulas. 
 
 ### Spells
 
@@ -103,5 +129,5 @@ Rolling active effect modifiers apply when making a roll. The last part of the k
 
 `system.roll.hp.bonus` _string_
 
-## Roll Data
+
 # Hooks
