@@ -86,7 +86,7 @@ Bonuses are static modifiers to core stats. Formulas can be used as bonuses valu
 ## Roll Data
 
 ## Roll Active Effects Keys
-Rolling active effect modifiers apply only when making a roll. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name, or only when using the item where the effect is defined (this). strings can contain full roll formulas, but ints can only use deterministic roll formulas. 
+Rolling active effect modifiers apply only when making a roll. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name, or only when using the item where the effect is defined (this). *Strings* can contain full roll formulas, but *Ints* can only use deterministic formulas. 
 
 ### Spells
 
