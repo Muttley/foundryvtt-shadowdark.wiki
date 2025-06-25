@@ -24,11 +24,7 @@ System Verison 4.0.0
 
 `system.class`: *uuid*
 
-`system.coins.gp`: *int*
-
-`system.coins.sp`: *int*
-
-`system.coins.cp`: *int*
+`system.coins.<gp|sp|cp>`: *int*
 
 `system.deity`: *uuid*
 
