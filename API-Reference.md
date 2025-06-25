@@ -1,6 +1,6 @@
 # Actor Data
 ## Player Data Model
-
+### Schema Fields
 `system.abilities.<str|dex|con|int|wis|cha>.base`: *int*
 
 `system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
@@ -40,6 +40,10 @@
 `system.patron`: *uuid*
 
 `system.slots`: *int*
+
+### getters
+
+`system.slotUsage.<coins|gear|gems|treasure|total>` *int*
 
 
 ## NPC Data Model
