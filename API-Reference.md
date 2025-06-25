@@ -1,39 +1,39 @@
 # Actor Data
 ## Player Data Model
 
-`ancestry`: *uuid*
+`system.ancestry`: *uuid*
 
-`attributes.hp.base`: *int*
+`system.attributes.hp.base`: *int*
 
-`attributes.hp.max`: *int*
+`system.attributes.hp.max`: *int*
 
-`attributes.hp.value`: *int*
+`system.attributes.hp.value`: *int*
 
-`attributes.ac.base`: *int*
+`system.attributes.ac.base`: *int*
 
-`attributes.ac.value`: *int*
+`system.attributes.ac.value`: *int*
 
-`background`: *uuid*
+`system.background`: *uuid*
 
-`class`: *uuid*
+`system.class`: *uuid*
 
-`coins.gp`: *int*
+`system.coins.gp`: *int*
 
-`coins.sp`: *int*
+`system.coins.sp`: *int*
 
-`coins.cp`: *int*
+`system.coins.cp`: *int*
 
-`deity`: *uuid*
+`system.deity`: *uuid*
 
-`languages`: *Array < uuid >*
+`system.languages`: *Array < uuid >*
 
-`luck.available`: *int*
+`system.luck.available`: *int*
 
-`luck.remaining`: *int*
+`system.luck.remaining`: *int*
 
-`patron`: *uuid*
+`system.patron`: *uuid*
 
-`slots`: *int*
+`system.slots`: *int*
 
 ## Active Effects Key for Bonuses
 Bonuses are static modifiers to core stats. Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number. ie __@level.value__ or __@attributes.con.value + 1__
