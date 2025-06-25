@@ -1,5 +1,16 @@
-# Rolling
-## Active Effects
+
+# Active Effects
+## Bonuses
+Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number.
+`system.bonus.ac` int
+`system.bonus.slots` int
+`system.bonus.hp` int
+`system.bonus.str` int
+`system.bonus.str` int
+`system.bonus.str` int
+`system.bonus.str` int
+
+## Rolling
 ### Spells
 
 `system.roll.spell.advantage.<all|name_of_spell>` _int_ <1|-1>
