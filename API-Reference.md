@@ -1,45 +1,97 @@
+# Actor Data
+## Player Data Model
 
-# Active Effects
-## Bonuses
-Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number.
-`system.bonus.ac` int
-`system.bonus.slots` int
-`system.bonus.hp` int
-`system.bonus.str` int
-`system.bonus.str` int
-`system.bonus.str` int
-`system.bonus.str` int
+`ancestry`: *uuid*
 
-## Rolling
+`attributes.hp.base`: *int*
+
+`attributes.hp.max`: *int*
+
+`attributes.hp.value`: *int*
+
+`attributes.ac.base`: *int*
+
+`attributes.ac.value`: *int*
+
+`background`: *uuid*
+
+`class`: *uuid*
+
+`coins.gp`: *int*
+
+`coins.sp`: *int*
+
+`coins.cp`: *int*
+
+`deity`: *uuid*
+
+`languages`: *Array < uuid >*
+
+`luck.available`: *int*
+
+`luck.remaining`: *int*
+
+`patron`: *uuid*
+
+`slots`: *int*
+
+## Active Effects Key for Bonuses
+Bonuses are static modifiers to core stats. Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number. ie __@level.value__ or __@attributes.con.value + 1__
+
+`system.bonus.attribute.str` *int*
+
+`system.bonus.attribute.dex` *int*
+
+`system.bonus.attribute.con` *int*
+
+`system.bonus.attribute.int` *int*
+
+`system.bonus.attribute.wis` *int*
+
+`system.bonus.attribute.cha` *int*
+
+`system.bonus.hp` *int*
+
+`system.bonus.ac` *int*
+
+`system.bonus.slots` *int*
+
+
+# Rolling
+## Active Effects Keys for rolls
+Rolling active effect modifiers apply when making a roll. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name, or only when using the item where the effect is defined.
+
 ### Spells
 
-`system.roll.spell.advantage.<all|name_of_spell>` _int_ <1|-1>
+`system.roll.spell.advantage.<all|name_of_spell>` _int_ < 1 or -1 >
 
-`system.roll.spell.bonus.<all|name_of_spell>` _string_ <rollFormula>
+`system.roll.spell.bonus.<all|name_of_spell>` _string_ 
 
-`system.roll.spell.damage.<all|name_of_spell>` _string_ <rollFormula>
+`system.roll.spell.damage.<all|name_of_spell>` _string_
 
 ### Attacks
 
-`system.roll.<melee|ranged>.advantage.<all|this|weapon_type|name_of_property>` _int_ < 1 | -1 >
+`system.roll.<melee|ranged>.advantage.<all|this|weapon_type|name_of_property>` _int_ < 1 or -1 >
 
-`system.roll.<melee|ranged>.bonus.<all|this|weapon_type|name_of_property>` _string_ <rollFormula>
+`system.roll.<melee|ranged>.bonus.<all|this|weapon_type|name_of_property>` _string_
 
-`system.roll.<melee|ranged>.damage.<all|this|weapon_type|name_of_property>` _string_ <rollFormula>
+`system.roll.<melee|ranged>.damage.<all|this|weapon_type|name_of_property>` _string_
 
-`system.roll.<melee|ranged>.extra-damage-die.<all|this|weapon_type|name_of_property>` _string_ <rollFormula>
+`system.roll.<melee|ranged>.extra-damage-die.<all|this|weapon_type|name_of_property>` _int_
 
-`system.roll.<melee|ranged>.upgrade-damage-die.<all|this|weapon_type|name_of_property>` _int_ < 1 | -1 >
-
-`system.roll.<melee|ranged>.success-threshold.<all|this|weapon_type|name_of_property>` _int_
-
-`system.roll.<melee|ranged>.failure-threshold.<all|this|weapon_type|name_of_property>` _int_
+`system.roll.<melee|ranged>.upgrade-damage-die.<all|this|weapon_type|name_of_property>` _int_ < 4 to -4 >
 
 `system.roll.<melee|ranged>.critical-multiplier.<all|this|weapon_type|name_of_property>` _int_
 
+`system.roll.<melee|ranged>.critical-threshold.<all|this|weapon_type|name_of_property>` _int_ 
+
+`system.roll.<melee|ranged>.failure-threshold.<all|this|weapon_type|name_of_property>` _int_ 
+
+
+
 ### Abilities
 
-`system.roll.ability.advantage.<all|name_of_ability>` _int_ < 1 | -1 >
+`system.roll.ability.advantage.<all|name_of_ability>` _int_ < 1 or -1 >
 
 `system.roll.ability.bonus.<all|name_of_ability>` _string_ <rollFormula>
 
@@ -47,7 +99,7 @@ Formulas can be used as bonuses values but must be deterministic, and resolve to
 
 ### HP
 
-`system.roll.hp.advantage` _int_ < 1 | -1 >
+`system.roll.hp.advantage` _int_ < 1 or -1 >
 
 `system.roll.hp.bonus` _string_
 
