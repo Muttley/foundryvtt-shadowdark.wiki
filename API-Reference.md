@@ -23,6 +23,10 @@ System Verison 4.0.0
 
 `system.languages`: *Array < uuid >*
 
+`system.level.value`: *int*
+
+`system.level.xp`: *int*
+
 `system.luck.available`: *int*
 
 `system.luck.remaining`: *int*
