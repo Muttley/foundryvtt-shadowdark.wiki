@@ -2,21 +2,14 @@ System Verison 4.0.0
 # Actor Data
 ## Player Data Model
 ### Schema Fields
-`system.abilities.<str|dex|con|int|wis|cha>.base`: *int*
-
-`system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
 
 `system.abilities.<str|dex|con|int|wis|cha>.value`: *int*
 
 `system.ancestry`: *uuid*
 
-`system.attributes.hp.base`: *int*
-
 `system.attributes.hp.max`: *int*
 
 `system.attributes.hp.value`: *int*
-
-`system.attributes.ac.base`: *int*
 
 `system.attributes.ac.value`: *int*
 
@@ -39,13 +32,12 @@ System Verison 4.0.0
 `system.slots`: *int*
 
 ### getters
+`system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
 
 `system.slotUsage.<coins|gear|gems|treasure|total>` *int*
 
 
 ## NPC Data Model
-
-`system.abilities.<str|dex|con|int|wis|cha>.base`: *int*
 
 `system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
 
@@ -59,26 +51,8 @@ System Verison 4.0.0
 
 
 
-## Bonus Active Effects Keys
-Bonuses are static modifiers to core stats. Formulas can be used as bonuses values but must be deterministic, and resolve to a single integer number. ie __@level.value + 1__
-
-`system.bonus.attribute.str` *int*
-
-`system.bonus.attribute.dex` *int*
-
-`system.bonus.attribute.con` *int*
-
-`system.bonus.attribute.int` *int*
-
-`system.bonus.attribute.wis` *int*
-
-`system.bonus.attribute.cha` *int*
-
-`system.bonus.hp` *int*
-
-`system.bonus.ac` *int*
-
-`system.bonus.slots` *int*
+## Active Effects
+Active Effects may target any data model keys. Formulas can be used but they must be deterministic and resolve to an integer number. ie __@level.value + 1__
 
 
 # Rolling
@@ -86,7 +60,7 @@ Bonuses are static modifiers to core stats. Formulas can be used as bonuses valu
 ## Roll Data
 
 ## Roll Active Effects Keys
-Rolling active effect modifiers apply only when making a roll. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name, or only when using the item where the effect is defined (this). *Strings* can contain full roll formulas, but *Ints* can only use deterministic formulas. 
+Active effects can be used to modify the properties of rolls. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name or property, or only when using the item that has the effect (this). *String* type keys can contain full roll formulas, but *Int* types can only use deterministic formulas. 
 
 ### Spells
 
