@@ -13,6 +13,8 @@ System Verison 4.0.0
 
 `system.attributes.ac.value`: *int*
 
+`system.attributes.ac.unarmored`: *int*
+
 `system.background`: *uuid*
 
 `system.class`: *uuid*
@@ -35,7 +37,8 @@ System Verison 4.0.0
 
 `system.slots`: *int*
 
-### getters
+### Dynamically Generated Values
+
 `system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
 
 `system.slotUsage.<coins|gear|gems|treasure|total>` *int*
@@ -61,10 +64,10 @@ Active Effects may target any data model keys. Formulas can be used but they mus
 
 # Rolling
 
-## Roll Data
+## Roll Options
 
 ## Roll Active Effects Keys
-Active effects can be used to modify the properties of rolls. The last part of the key selected whether the modifier will apply to all rolls, when using items with a specific name or property, or only when using the item that has the effect (this). *String* type keys can contain full roll formulas, but *Int* types can only use deterministic formulas. 
+Active effects can be used to modify the properties of rolls. The last part of the key modifies whether the modifier will apply to all rolls, using items with a specific name or property, or only when using the item that has the effect (this). *String* type keys can contain full roll formulas, but *Int* types can only use deterministic formulas. 
 
 ### Spells
 
@@ -94,7 +97,7 @@ Active effects can be used to modify the properties of rolls. The last part of t
 
 
 
-### Abilities
+### Class Abilities
 
 `system.roll.ability.advantage.<all|name_of_ability>` _int_ < 1 or -1 >
 
@@ -107,6 +110,18 @@ Active effects can be used to modify the properties of rolls. The last part of t
 `system.roll.hp.advantage` _int_ < 1 or -1 >
 
 `system.roll.hp.bonus` _string_
+
+### Initiative
+
+`system.roll.initiative.advantage` _int_ < 1 or -1 >
+
+`system.roll.initiative.bonus` _string_
+
+### Stats
+
+`system.roll.<str|dex|con|int|wis|cha>.advantage` _int_ < 1 or -1 >
+
+`system.roll.<str|dex|con|int|wis|cha>.bonus` _string_
 
 
 # Hooks
