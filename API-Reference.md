@@ -64,7 +64,52 @@ Active Effects may target any data model keys. Formulas can be used but they mus
 
 # Rolling
 
-## Roll Options
+`shadowdark.dice.rollFromConfig(rollConfig)`
+
+```
+rollConfig {
+	actor: actorDocument
+	attack: {
+		type: string < melee | ranged > // Options: "melee", "ranged". Default: "melee"
+		range: string < close | near | far >
+		handedness: string <1H | 2H > 
+		ammunitionType: string //Name of the ammunition type to consume.
+		criticalMuliplier: int
+		features: string []
+	},
+	cast: {
+		focus: bool
+		range: string < close | near | far >
+		durations: 
+		features: string []
+	}
+	damageRoll: rollOptions
+	flavorText: string
+	item: itemDocument
+	mainFormGroups: formGroup []
+	mainRoll: rollOptions
+	optionalFormGroups: formGroup []
+	rollingMode: string < publicroll | gmroll | blindroll | selfroll >
+	skipPrompt: bool
+	target: tokenDocument
+	title: string
+}
+```
+```
+rollOptions {
+	advantage: int < 0 (normal) | 1 (advantage) | -1 (disadvantage) >
+	advantageTooltips: string
+	base: string
+	bonus: string
+	criticalSuccessAt: int
+	criticalFailureAt: int
+	dc: int
+	formula: string
+	label: string
+	type: string
+	tooltips: string
+}
+```
 
 ## Roll Active Effects Keys
 Active effects can be used to modify the properties of rolls. The last part of the key modifies whether the modifier will apply to all rolls, using items with a specific name or property, or only when using the item that has the effect (this). *String* type keys can contain full roll formulas, but *Int* types can only use deterministic formulas. 
