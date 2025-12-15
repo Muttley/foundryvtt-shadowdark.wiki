@@ -1,7 +1,7 @@
 # Setting up Your Development Environment
 The following software/versions are required for building and testing the system at the current time.
 
- - NodeJS v22
+ - NodeJS v22.x
 
 If you use the Visual Studio Code editor, a number of helpful extensions are recommended (but not required):
 
@@ -81,6 +81,33 @@ Within the repository you can run the following to compile the system and then w
 npm run build:watch
 ```
 This will allow you to make changes to the code within the repository and then just use `F5` to refresh Foundry and pick up the changes for testing.
+
+If you enable Hot Reloading in Foundry by passing the `--hotReload` command line parameter when starting it, then any CSS or i18n changes will automatically reloaded without any need to refresh the browser manually.
+
+## Improved Intellisense for Visual Studio Code
+If you are using Visual Studio Code to edit code then you can improve the Intellisense provided as follows.
+
+Copy the `example-foundry-config.yaml` file to `foundry-config.yaml`:
+
+##### Linux or OS X
+```
+cp example-foundry-config.yaml foundry-config.yaml
+```
+
+##### Windows
+```
+copy example-foundry-config.yaml foundry-config.yaml
+```
+
+Edit this file and ensure that the `installPath` points to your Foundry VTT installation directory, and then run the following command:
+```
+npm run createSymlinks
+```
+This will create a gitignored directory called `foundry` in the repository.
+
+Once this is done you can restart Visual Studio Code which will now be able to access this additional Intellisense.
+
+See this Wiki article for more details: [Foundry VTT Community Wiki - Improving Intellisense](https://foundryvtt.wiki/en/development/guides/improving-intellisense)
 
 # Coding Style
 Please use the existing code as a guide, as well as conforming to [Editor Config](https://editorconfig.org) and [ESLint](https://eslint.org) settings included within the repository.
