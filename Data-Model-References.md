@@ -1,4 +1,4 @@
-System Verison 4.0.0
+System Version 4.0.0
 # Actor Data
 ## Player Data Model
 ### Schema Fields
@@ -75,15 +75,15 @@ rollConfig {
 		handedness: string <1H | 2H > 
 		ammunitionType: string //Name of the ammunition type to consume.
 		criticalMuliplier: int
-		features: string []
 	},
 	cast: {
 		focus: bool
 		range: string < close | near | far >
 		durations: 
-		features: string []
+		
 	}
 	damageRoll: rollOptions
+        features: string []
 	flavorText: string
 	item: itemDocument
 	mainFormGroups: formGroup []
@@ -124,21 +124,21 @@ Active effects can be used to modify the properties of rolls. The last part of t
 
 ### Attacks
 
-`system.roll.<melee|ranged>.advantage.<all|this|weapon_type|name_of_property>` _int_ < 1 or -1 >
+`system.roll.<attack|melee|ranged>.advantage.<all|this|weapon_type|name_of_property>` _int_ < 1 or -1 >
 
-`system.roll.<melee|ranged>.bonus.<all|this|weapon_type|name_of_property>` _string_
+`system.roll.<attack|melee|ranged>.bonus.<all|this|weapon_type|name_of_property>` _string_
 
-`system.roll.<melee|ranged>.damage.<all|this|weapon_type|name_of_property>` _string_
+`system.roll.<attack|melee|ranged>.damage.<all|this|weapon_type|name_of_property>` _string_
 
-`system.roll.<melee|ranged>.extra-damage-die.<all|this|weapon_type|name_of_property>` _int_
+`system.roll.<attack|melee|ranged>.extra-damage-die.<all|this|weapon_type|name_of_property>` _int_
 
-`system.roll.<melee|ranged>.upgrade-damage-die.<all|this|weapon_type|name_of_property>` _int_ < 4 to -4 >
+`system.roll.<attack|melee|ranged>.upgrade-damage-die.<all|this|weapon_type|name_of_property>` _int_ < 4 to -4 >
 
-`system.roll.<melee|ranged>.critical-multiplier.<all|this|weapon_type|name_of_property>` _int_
+`system.roll.<attack|melee|ranged>.critical-multiplier.<all|this|weapon_type|name_of_property>` _int_
 
-`system.roll.<melee|ranged>.critical-threshold.<all|this|weapon_type|name_of_property>` _int_ 
+`system.roll.<attack|melee|ranged>.critical-threshold.<all|this|weapon_type|name_of_property>` _int_ 
 
-`system.roll.<melee|ranged>.failure-threshold.<all|this|weapon_type|name_of_property>` _int_ 
+`system.roll.<attack|melee|ranged>.failure-threshold.<all|this|weapon_type|name_of_property>` _int_ 
 
 
 
