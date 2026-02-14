@@ -150,6 +150,10 @@ Active effects can be used to modify the properties of rolls. The last part of t
 
 `system.roll.ability.damage.<all|name_of_ability>` _string_ <rollFormula>
 
+### Class Talents
+
+`system.bonus.backstabdice` _int_
+
 ### HP
 
 `system.roll.hp.advantage` _int_ < 1 or -1 >
