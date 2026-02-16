@@ -168,9 +168,9 @@ Active effects can be used to modify the properties of rolls. The last part of t
 
 ### Stats
 
-`system.roll.<str|dex|con|int|wis|cha>.advantage` _int_ < 1 or -1 >
+`system.roll.stat.advantage.<all|str|dex|con|int|wis|cha>` _int_ < 1 or -1 >
 
-`system.roll.<str|dex|con|int|wis|cha>.bonus` _string_
+`system.roll.stat.bonus.<all|str|dex|con|int|wis|cha>` _int_
 
 
 # Hooks
