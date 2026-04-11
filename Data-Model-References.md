@@ -7,13 +7,15 @@ System Version 4.0.0
 
 `system.ancestry`: *uuid*
 
+`system.alignment`: *string* <"lawful", "neutral", "chaotic">
+
+`system.attributes.ac.value`: *int* 
+
+`system.attributes.ac.<this|armor_base_type|name_of_property|unarmored>`: *int*
+
 `system.attributes.hp.max`: *int*
 
 `system.attributes.hp.value`: *int*
-
-`system.attributes.ac.value`: *int*
-
-`system.attributes.ac.unarmored`: *int*
 
 `system.background`: *uuid*
 
@@ -35,7 +37,11 @@ System Version 4.0.0
 
 `system.patron`: *uuid*
 
+`system.renown`: *int*
+
 `system.slots`: *int*
+
+`system.spellcastingClasses` : *Array < String >*
 
 ### Dynamically Generated Values
 
