@@ -181,84 +181,70 @@ Active effects can be used to modify the properties of rolls. The last part of t
 
 # Hooks
 
-### `SD-Roll-Dialog`
+### SD-Roll-Dialog
 
 Fires while the roll dialog is being prepared, before it renders. Can be used to modify dialog options such as situational effects, ammunition choices, and roll mode.
 
 **Cancellable:** No
 
-| Argument | Type | Description |
-|---|---|---|
-| `context` | Object | The prepared render context for the roll dialog |
+**Argument:** `context` (Object) — The prepared render context for the roll dialog
 
 ---
 
-### `SD-Stat-Check`
+### SD-Stat-Check
 
 Fires after the roll dialog is confirmed, before an ability check is rolled. Applies to both PCs and NPCs.
 
 **Cancellable:** Yes — returning `false` aborts the roll
 
-| Argument | Type | Description |
-|---|---|---|
-| `config` | Object | The roll config object |
+**Argument:** `config` (Object) — The roll config object
 
 ---
 
-### `SD-Player-Attack`
+### SD-Player-Attack
 
 Fires after the roll dialog is confirmed, before an attack roll is made.
 
 **Cancellable:** Yes — returning `false` aborts the roll
 
-| Argument | Type | Description |
-|---|---|---|
-| `config` | Object | The roll config object |
+**Argument:** `config` (Object) — The roll config object
 
 ---
 
-### `SD-Player-Spell`
+### SD-Player-Spell
 
 Fires after the roll dialog is confirmed, before a player casts a spell.
 
 **Cancellable:** Yes — returning `false` aborts the roll
 
-| Argument | Type | Description |
-|---|---|---|
-| `config` | Object | The roll config object |
+**Argument:** `config` (Object) — The roll config object
 
 ---
 
-### `SD-NPC-Attack`
+### SD-NPC-Attack
 
 Fires after the roll dialog is confirmed, before an attack roll is made.
 
 **Cancellable:** Yes — returning `false` aborts the roll
 
-| Argument | Type | Description |
-|---|---|---|
-| `config` | Object | The roll config object |
+**Argument:** `config` (Object) — The roll config object
 
 ---
 
-### `SD-NPC-Spell-Cast`
+### SD-NPC-Spell-Cast
 
 Fires after the roll dialog is confirmed, before an NPC casts a spell.
 
 **Cancellable:** Yes — returning `false` aborts the roll
 
-| Argument | Type | Description |
-|---|---|---|
-| `config` | Object | The roll config object |
+**Argument:** `config` (Object) — The roll config object
 
 ---
 
-### `SD-Player-classAbility`
+### SD-Player-classAbility
 
 Fires after the roll dialog is confirmed, before a class ability is used.
 
 **Cancellable:** Yes — returning `false` aborts the action
 
-| Argument | Type | Description |
-|---|---|---|
-| `config` | Object | The roll config object |
+**Argument:** `config` (Object) — The roll config object
