@@ -83,6 +83,7 @@ rollConfig {
 		criticalMuliplier: int
 	},
 	cast: {
+                damageType: string
 		focus: bool
 		range: string < close | near | far >
 		durations: 
@@ -107,6 +108,7 @@ rollOptions {
 	advantageTooltips: string
 	base: string
 	bonus: string
+        criticalHit: bool
 	criticalSuccessAt: int
 	criticalFailureAt: int
 	dc: int
