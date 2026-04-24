@@ -92,7 +92,7 @@ rollConfig {
 	damageRoll: rollOptions
         features: string []
 	flavorText: string
-	item: itemDocument
+	itemUuid: DocumentUUID
 	mainFormGroups: formGroup []
 	mainRoll: rollOptions
 	optionalFormGroups: formGroup []
