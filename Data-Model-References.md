@@ -5,8 +5,6 @@ System Version 4.0.0
 
 `system.abilities.<str|dex|con|int|wis|cha>.value`: *int*
 
-`system.ancestry`: *uuid*
-
 `system.alignment`: *string* <"lawful", "neutral", "chaotic">
 
 `system.attributes.ac.value`: *int* 
@@ -17,13 +15,7 @@ System Version 4.0.0
 
 `system.attributes.hp.value`: *int*
 
-`system.background`: *uuid*
-
-`system.class`: *uuid*
-
 `system.coins.<gp|sp|cp>`: *int*
-
-`system.deity`: *uuid*
 
 `system.languages`: *Array < uuid >*
 
@@ -35,17 +27,25 @@ System Version 4.0.0
 
 `system.luck.remaining`: *int*
 
-`system.patron`: *uuid*
-
 `system.renown`: *int*
 
 `system.slots`: *int*
 
-`system.spellcastingClasses` : *Array < String >*
+`system.spellcasting.classes` : *Array < String >*
 
-### Dynamically Generated Values
+### Read Only Values
 
 `system.abilities.<str|dex|con|int|wis|cha>.mod`: *int*
+
+`system.ancestry`: *uuid*
+
+`system.background`: *uuid*
+
+`system.class`: *uuid*
+
+`system.deity`: *uuid*
+
+`system.patron`: *uuid*
 
 `system.slotUsage.<coins|gear|gems|treasure|total>` *int*
 
