@@ -73,49 +73,65 @@ Active Effects may target any data model keys. Formulas can be used but they mus
 `shadowdark.dice.rollFromConfig(rollConfig)`
 
 ```
-rollConfig {
-	actor: actorDocument
-	attack: {
-		type: string < melee | ranged > // Options: "melee", "ranged". Default: "melee"
-		range: string < close | near | far >
-		handedness: string <1H | 2H > 
-		ammunitionType: string //Name of the ammunition type to consume.
-		criticalMuliplier: int
-	},
-	cast: {
-                damageType: string
-		focus: bool
-		range: string < close | near | far >
-		durations: 
-		
-	}
-	damageRoll: rollOptions
-        features: string []
-	flavorText: string
-	itemUuid: DocumentUUID
-	mainFormGroups: formGroup []
-	mainRoll: rollOptions
-	optionalFormGroups: formGroup []
-	rollingMode: string < publicroll | gmroll | blindroll | selfroll >
-	skipPrompt: bool
-	target: tokenDocument
-	title: string
+rollConfig
+{
+  // Actor context
+  "actorId": "string (UUID)",         // required — the rolling actor
+  "itemUuid": "string (UUID)",        // optional — weapon/spell/item being used
+  "targetUuid": "string (UUID)",      // optional — target token/document
+
+  // Roll presentation
+  "type": "string",                   // "check" | "attack" | "spell" | "ability" | "damage"
+  "heading": "string",               // display heading (localization key or plain string)
+  "rollMode": "string",              // CONST.DICE_ROLL_MODES: "public" | "private" | "blind" | "self"
+  "skipPrompt": "boolean",           // skip the roll dialog and roll immediately
+  "descriptions": ["string"],        // array of HTML description strings shown on card
+
+  // Situational effects
+  "situational": ["string (UUID)"],  // available situational effect UUIDs
+  "selected": ["string (UUID)"],     // chosen situational effect UUIDs (set in dialog)
+
+
+  // Type-specific sub-objects (one present depending on roll type)
+  "check": { /* see CheckOptions */ },
+  "attack": { /* see AttackOptions */ },
+  "cast": { /* see CastOptions */ },
+
+  // Roll sub-objects (both share rollOptions schema)
+  "mainRoll": { /* rollOptions */ },
+  "damageRoll": { /* rollOptions */ }
 }
 ```
 ```
-rollOptions {
-	advantage: int < 0 (normal) | 1 (advantage) | -1 (disadvantage) >
-	advantageTooltips: string
-	base: string
-	bonus: string
-        criticalHit: bool
-	criticalSuccessAt: int
-	criticalFailureAt: int
-	dc: int
-	formula: string
-	label: string
-	type: string
-	tooltips: string
+rollOptions
+{
+  // Formula
+  "type": "string",           // "main" (mainRoll) | "damage" (damageRoll) — set internally
+  "base": "string",           // base die: "d20", "d12", "d8", "d6", etc.
+  "formula": "string",        // full dice formula: "d20+5", "2d6+3"
+  "modified": "boolean",      // true if user edited the formula in the dialog
+  "bonus": "string",          // formatted bonus portion: " + 5" | " - 2"
+  "label": "string",          // display label for the roll row
+
+  // Outcome thresholds
+  "dc": "number",                  // difficulty class for success/failure evaluation
+  "canCritical": "boolean",        // whether criticals apply
+  "criticalSuccessAt": "number",   // die face that triggers a crit (e.g. 20)
+  "criticalFailureAt": "number",   // die face that triggers a fumble (e.g. 1)
+
+  // Advantage system
+  "advantage": "number",      // 1 = advantage | 0 = normal | -1 = disadvantage
+
+  // Tooltip string shown in the roll breakdown
+  "tooltips": "string",       // comma-separated descriptor strings
+
+  // Reroll flag
+  "reroll": "boolean",        // true when this roll is a reroll
+
+  // damageRoll-only fields
+  "criticalHit": "boolean",        // true when the paired mainRoll was a crit
+  "criticalMultiplier": "number",  // damage multiplier on crit (e.g. 2)
+
 }
 ```
 
