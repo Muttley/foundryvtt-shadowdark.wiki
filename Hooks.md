@@ -1,5 +1,3 @@
-## Hooks
-
 | Hook Name | Descriptions | Cancellable | Argument
 |-----------|--------------|-------------|---------
 | **SD-Roll-Dialog** | Fires while the roll dialog is being prepared, before it renders. Can be used to modify dialog options such as situational effects, ammunition choices, and roll mode. | No | Argument: `context` (Object) — The prepared render context for the roll dialog
