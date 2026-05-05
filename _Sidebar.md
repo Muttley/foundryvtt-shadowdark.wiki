@@ -2,7 +2,7 @@
   - [[Active Effects]]
   - [[Effects]]
 - [[System API]]
-  - [[Data Model Reference]]
+  - [[Data Models]]
   - [[Rolls]]
   - [[Hooks]]
 - [[Contributing]]
