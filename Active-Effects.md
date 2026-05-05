@@ -123,8 +123,8 @@ The AE _Value_ field accepts variables that refer to attribute keys (e.g. `@attr
 
 > [!IMPORTANT]
 > Make sure to drop the `system` prefix for variables:<br>
-> ✅ `@attribute.hp.max`<br>
-> ❌ `@system.attribute.hp.max`
+> ✅ `@attributes.hp.max`<br>
+> ❌ `@system.attributes.hp.max`
 
 ## Examples
 ### Speak Giant
