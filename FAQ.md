@@ -10,10 +10,10 @@ Alternatively, you can enter the key/value pair into the Active Effect manually.
 ## How do I create an Item with an effect duration?
 It's not yet possible to create non-_Effect_ Item (e.g., a Potion Item) with an effect duration (Active Effect durations are not yet utilized). A workaround is to: 
 
-1. Create an _Effect_ Item called (e.g. Potion of Fire Resistance).
+1. Create an _Effect_ Item (e.g. Potion of Fire Resistance).
 2. Add a dummy, placeholder Active Effect that doesn't need a value. This will ensure the effect shows up in the Effects Panel. Note that the icon that displays in the Effects Panel will also be determined by the Active Effect, not the Effect Item.
 3. Set a value for Rounds on the Effect Item. 
-4. When Combat is happening, add the Effect Item to the character (Items with a duration of Rounds can only be added during combat).
+4. When combat is underway, add the Effect Item to the character (Items with a duration of Rounds can only be added during combat).
 4. The Effect duration will decrease as the rounds elapse.
 
 [adding-an-effect-with-duration.webm](https://github.com/user-attachments/assets/bb6f1af8-02db-48c8-9113-dfc3a2c5f852)
