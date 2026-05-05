@@ -1,3 +1,3 @@
-- [[Data Model Reference]]
-- [[Roll Object Configurations]]
+- [[Data Models]]
+- [[Rolls]]
 - [[Hooks]]
