@@ -8,5 +8,5 @@ Watch **Shadowdark RPG on Foundry VTT - Tutorial Part 1: Basics**:
   - [[Effects]]
 - [[System API]]
 - [[Contributing]]
-  - [[Developing for the System]]
+  - [[Set up a Development Environment]]
 - [[FAQ]]
