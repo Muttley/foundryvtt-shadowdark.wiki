@@ -1,4 +1,3 @@
-# Setting up Your Development Environment
 The following software/versions are required for building and testing the system at the current time.
 
  - NodeJS v22.x
