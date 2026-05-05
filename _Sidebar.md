@@ -3,7 +3,7 @@
   - [[Effects]]
 - [[System API]]
   - [[Data Model Reference]]
-  - [[Roll Object Configurations]]
+  - [[Rolls]]
   - [[Hooks]]
 - [[Contributing]]
   - [[Set up a Development Environment]]
