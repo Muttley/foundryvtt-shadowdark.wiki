@@ -26,7 +26,7 @@ It's not yet possible to create non-_Effect_ Item (e.g., a Potion Item) with an 
 <br>
 <br>
 
-## How do I set up auto-calculation of to hit for attack rolls/auto rolling damage?
+## How do I set up auto-calculation of to-hit for attack rolls/auto-rolling damage?
 
 In **Game Settings > Configure Settings > Shadowdark RPG**:
 - **Check Auto Roll Damage.** This automatically rolls damage dice after a hit.
