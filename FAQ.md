@@ -1,3 +1,12 @@
+## Why isn't the Spells tab isn't showing on my player sheet?
+Make sure you're on v4.0.3 of the system. Then try dragging the relevant spellcasting Talent from the Compendium:
+
+<img width="523" height="373" alt="drag-talent" src="https://github.com/user-attachments/assets/d8867c6c-727b-4dfc-9d9a-be2e0e322b75" />
+
+Alternatively, you can enter the key/value pair into the Active Effect manually:
+
+<img width="548" height="251" alt="spell-class" src="https://github.com/user-attachments/assets/52fce467-decb-4607-813b-770a451b6987" />
+
 ## What is a UUID? Where do I find it?
 
 A UUID (Universal Unique Identifier) is the name of an individual thing (technically _Document_, e.g., Actor, Item, Journal, etc.) in Foundry. UUIDs can be used in Active Effects and Macros to reference those entities in your game. Examples:
