@@ -3,7 +3,7 @@ Make sure you're on v4.0.3 of the system. Then try re-adding the relevant spellc
 
 <img width="523" height="373" alt="drag-talent" src="https://github.com/user-attachments/assets/d8867c6c-727b-4dfc-9d9a-be2e0e322b75" />
 
-Alternatively, you can enter the key/value pair into the Active Effect manually. A list of acceptable values can be found on the [[Active Effects|https://github.com/Muttley/foundryvtt-shadowdark/wiki/Active-Effects#character-keys]] page.
+Alternatively, you can enter the key/value pair into the Active Effect manually using the `system.spellcasting.classes` key. A list of acceptable values can be found on the [[Active Effects|https://github.com/Muttley/foundryvtt-shadowdark/wiki/Active-Effects#character-keys]] page.
 
 <img width="548" height="251" alt="spell-class" src="https://github.com/user-attachments/assets/52fce467-decb-4607-813b-770a451b6987" />
 
