@@ -1,7 +1,7 @@
 ## Developing for the System
 To start hacking: 
-- Set up your development environment
-- Read the System API documentation
+- [[Set up a Development Environment]]
+- [[Read the System API documentation|System API]].
 
 ## Other ways to contribute
 
