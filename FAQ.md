@@ -7,6 +7,10 @@ Alternatively, you can enter the key/value pair into the Active Effect manually.
 
 <img width="548" height="251" alt="spell-class" src="https://github.com/user-attachments/assets/52fce467-decb-4607-813b-770a451b6987" />
 
+<br>
+<br>
+<br>
+
 ## How do I create an Item with an effect duration?
 It's not yet possible to create non-_Effect_ Item (e.g., a Potion Item) with an effect duration (Active Effect durations are not yet utilized). A workaround is to: 
 
@@ -17,6 +21,10 @@ It's not yet possible to create non-_Effect_ Item (e.g., a Potion Item) with an 
 4. The Effect duration will decrease as the rounds elapse.
 
 [adding-an-effect-with-duration.webm](https://github.com/user-attachments/assets/bb6f1af8-02db-48c8-9113-dfc3a2c5f852)
+
+<br>
+<br>
+<br>
 
 ## What is a UUID? Where do I find it?
 
@@ -29,15 +37,27 @@ To find an entity's UUID, locate it's sheet in the Foundry sidebar or a Compendi
 
 <img width="463" height="334" alt="uuid" src="https://github.com/user-attachments/assets/09f49057-f9e8-4cf9-850a-a64f37def9b3" />
 
+<br>
+<br>
+<br>
+
 ## What's a slugified name?
 
 "Slugifying" text refers to making it **lowercase**, **replacing spaces with hyphens**, and **removing special characters**. This makes it standardized and digestible for processing by code. Active Effect keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
+
+<br>
+<br>
+<br>
 
 ## What's the difference between an Effect and an Active Effect?
 
 Effect Items have been necessary containers for holding Active Effects and extending them with the capacity for _duration_. Under the hood, Spell Effects, Talents, and Magic Items make use of Effect Items, and independent Effects can be created in Items > Create Item.
 
 However in recent versions of Foundry, Active Effect functionality has become more robust, and duration is now a core Active Effect property. The _Active Effect Document_, released with Foundry 14 (2026), makes Active Effects first-class citizens, and renders the Effect Item unnecessary. Effect Items will be removed in a future version of the Shadowdark system.
+
+<br>
+<br>
+<br>
 
 ## How do I add a custom ammo type, like sling bullets?
 Currently, ammo types listed in the Weapon Item dropdown are collected from Compendiums. Create a custom Compendium and add the new ammo type.
