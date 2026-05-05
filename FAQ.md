@@ -26,6 +26,20 @@ It's not yet possible to create non-_Effect_ Item (e.g., a Potion Item) with an 
 <br>
 <br>
 
+## How do I set up auto-calculation of to hit for attack rolls/auto rolling damage?
+
+In **Game Settings > Configure Settings > Shadowdark RPG**:
+- **Check Auto Roll Damage.** This automatically rolls damage dice after a hit.
+- **Check Enable Attack Targeting.** This automatically calculates whether an attack hits based on the AC of a targeted token.
+
+When a Player targets a monster and attacks, the roll will be made against its AC and will show success or failure in the chat card. If the attack succeeds, the GM can then apply damage to the selected tokens or selected targets.
+
+<img width="289" height="303" alt="apply-damage" src="https://github.com/user-attachments/assets/4f1eeb4b-3c48-4b60-a96b-8efc05ea4a8c" />
+
+<br>
+<br>
+<br>
+
 ## What is a UUID? Where do I find it?
 
 A UUID (Universal Unique Identifier) is the name of an individual thing (technically _Document_, e.g., Actor, Item, Journal, etc.) in Foundry. UUIDs can be used in Active Effects and Macros to reference those entities in your game. Examples:
