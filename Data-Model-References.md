@@ -1,4 +1,4 @@
-# Data Models
+# Actor Data
 
 System Version 4.0.0
 
@@ -34,7 +34,7 @@ System Version 4.0.0
 | `system.patron` | uuid |
 | `system.slotUsage.<coins\|gear\|gems\|treasure\|total>` | int |
 
-# Rolls 
+# Rolling
 
 ### `rollConfig`
 
