@@ -1,6 +1,6 @@
 System Version 4.0.0
 
-## Actor Data
+# Actor Data
 ### Player Data Model
 | Schema Field | Type |
 |--------------|------|
@@ -32,7 +32,7 @@ System Version 4.0.0
 | `system.patron` | uuid |
 | `system.slotUsage.<coins\|gear\|gems\|treasure\|total>` | int |
 
-## Rolling
+# Rolling
 
 ### `rollConfig`
 
@@ -102,7 +102,7 @@ The table below lists available properties to set on the `rollConfig` object.
 | `cast` | `duration` | string | `spell.system.duration`
 | `cast` | `damageType` | string | Damage type or "healing"
 
-## Hooks
+# Hooks
 
 | Hook Name | Descriptions | Cancellable | Argument
 |-----------|--------------|-------------|---------
