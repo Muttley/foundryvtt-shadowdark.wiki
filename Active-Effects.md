@@ -140,7 +140,8 @@ Cursed item using Override.
 - Value: `8`
 - Priority: `50` (default so it's applied last)
 
-### INT modifier-based attack bonus on specific weapon
+### INT modifier-based attack bonus on specific dagger
+Remove the `Finesse` property unless you want to stack with STR/DEX bonus.
 - Attribute Key: `system.roll.attack.bonus.this`
 - Change Mode: `Add`
 - Value: `max(@abilities.int.mod, 0)`
