@@ -140,8 +140,7 @@ Cursed item using Override.
 - Value: `8`
 - Priority: `50` (default so it's applied last)
 
-### INT modifier-based attack bonus
-
+### INT modifier-based attack bonus on specific weapon
 - Attribute Key: `system.roll.attack.bonus.this`
 - Change Mode: `Add`
 - Value: `max(@abilities.int.mod, 0)`
