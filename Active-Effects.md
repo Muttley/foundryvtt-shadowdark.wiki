@@ -140,6 +140,13 @@ Cursed item using Override.
 - Value: `8`
 - Priority: `50` (default so it's applied last)
 
+### INT modifier-based attack bonus
+
+- Attribute Key: `system.roll.attack.bonus.this`
+- Change Mode: `Add`
+- Value: `max(@abilities.int.mod, 0)`
+- Priority: `20` (default)
+
 ### Increased weapon damage with HP loss
 +1 to both melee and ranged damage using any weapon (to a maximum of +3) for every 10 HP lost.
 - Attribute Key: `system.roll.attack.damage.all`
