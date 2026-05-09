@@ -141,11 +141,10 @@ Cursed item using Override.
 - Priority: `50` (default so it's applied last)
 
 ### INT modifier-based attack bonus on specific dagger
-Remove the dagger's `Finesse` property unless you want to stack with STR/DEX bonus.
 - Attribute Key: `system.roll.attack.bonus.this`
-- Change Mode: `Add`
+- Change Mode: `Override`
 - Value: `max(@abilities.int.mod, 0)`
-- Priority: `20` (default)
+- Priority: `50` (default so it's applied last)
 
 ### Increased weapon damage with HP loss
 +1 to both melee and ranged damage using any weapon (to a maximum of +3) for every 10 HP lost.
