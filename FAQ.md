@@ -1,5 +1,5 @@
 ## Why isn't the Spells tab showing on my player sheet?
-*v4.0.4 of the system fixes this bug.* But there could be outlying cases—in which case, keep reading.
+**v4.0.4 of the system fixes this bug.** But there could be outlying cases—in which case, keep reading.
 
 Make sure you're on v4.0.3 of the system. Then try re-adding the relevant spellcasting Talent from the Compendium:
 
