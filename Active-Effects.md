@@ -80,8 +80,8 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 | Attack | `system.roll.attack\|melee\|ranged.extra-damage-die.all\|this\|weapon-type\|name-of-property` | Number
 | Attack | `system.roll.attack\|melee\|ranged.upgrade-damage-die.all\|this\|weapon-type\|name-of-property` | 4 to -4
 | Attack | `system.roll.attack\|melee\|ranged.critical-multiplier.all\|this\|weapon-type\|name-of-property` | Number
-| Attack | `system.roll.attack\|melee\|ranged.critical-threshold.all\|this\|weapon-type\|name-of-property` | Number
-| Attack | `system.roll.attack\|melee\|ranged.failure-threshold.all\|this\|weapon-type\|name-of-property` | Number
+| Attack | `system.roll.attack\|melee\|ranged.critical-success.all\|this\|weapon-type\|name-of-property` | Number
+| Attack | `system.roll.attack\|melee\|ranged.critical-failure.all\|this\|weapon-type\|name-of-property` | Number
 | Class Ability | `system.roll.ability.advantage.all\|name-of-ability` | adv: 1<br>dis: -1
 | Class Ability | `system.roll.ability.bonus.all\|name-of-ability` | Text
 | Class Ability | `system.roll.damage.bonus.all\|name-of-ability` | Text
