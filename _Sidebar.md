@@ -6,5 +6,6 @@
   - [[Rolls]]
   - [[Hooks]]
 - [[Contributing]]
+  - [[AI Usage Policy]]
   - [[Set up a Development Environment]]
 - [[FAQ]]
