@@ -1,6 +1,6 @@
 ## AI Usage Policy
 
-The use of AI to generate code or assets for contribution is not permitted under any circumstances.
+The use of AI tools to generate code or assets for contribution is not permitted under any circumstances.
 
 ## Developing for the System
 To start hacking: 
