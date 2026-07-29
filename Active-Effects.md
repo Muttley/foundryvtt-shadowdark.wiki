@@ -77,6 +77,7 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 | Attack | `system.roll.attack\|melee\|ranged.advantage.all\|this\|weapon-type\|name-of-property` | adv: 1<br>dis: -1
 | Attack | `system.roll.attack\|melee\|ranged.bonus.all\|this\|weapon-type\|name-of-property` | Text
 | Attack | `system.roll.attack\|melee\|ranged.damage.all\|this\|weapon-type\|name-of-property` | Text
+| Attack | `system.roll.attack\|melee\|ranged.explode-damage-die.all\|this\|weapon-type\|name-of-property` | Number
 | Attack | `system.roll.attack\|melee\|ranged.extra-damage-die.all\|this\|weapon-type\|name-of-property` | Number
 | Attack | `system.roll.attack\|melee\|ranged.upgrade-damage-die.all\|this\|weapon-type\|name-of-property` | 4 to -4
 | Attack | `system.roll.attack\|melee\|ranged.critical-multiplier.all\|this\|weapon-type\|name-of-property` | Number
