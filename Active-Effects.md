@@ -74,7 +74,7 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 ### Roll Keys
 | Type | Key | Value |
 |------|-----|-------|
-| Attack | `system.roll.[attack\|melee\|ranged].advantage.[all\|this\|weapon-type\|name-of-property`] | adv: 1<br>dis: -1
+| Attack | `system.roll.\[attack\|melee\|ranged\].advantage.\[all\|this\|weapon-type\|name-of-property`\] | adv: 1<br>dis: -1
 | Attack | `system.roll.attack\|melee\|ranged.bonus.all\|this\|weapon-type\|name-of-property` | Text
 | Attack | `system.roll.attack\|melee\|ranged.damage.all\|this\|weapon-type\|name-of-property` | Text
 | Attack | `system.roll.attack\|melee\|ranged.damage-advantage.all\|this\|weapon-type\|name-of-property` | adv: 1<br>dis: -1
