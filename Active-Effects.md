@@ -59,7 +59,7 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 |----|--------|
 | `system.abilities.(str\|dex\|con\|int\|wis\|cha).value` | Number
 | `system.attributes.ac.value` | Number
-| `system.attributes.ac.(this\|armor-base-type\|name-of-property\|unarmored`) | Number
+| `system.attributes.ac.(this\|armor-base-type\|name-of-property\|unarmored)` | Number
 | `system.attributes.hp.max` | Number 
 | `system.attributes.hp.value` | Number
 | `system.languages` | UUID
