@@ -74,29 +74,29 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 ### Roll Keys
 | Type | Key | Value |
 |------|-----|-------|
-| Attack | `system.roll.(attack\|melee\|ranged).advantage.(all\|this\|weapon-type\|name-of-property`) | adv: 1<br>dis: -1
-| Attack | `system.roll.(attack\|melee\|ranged).bonus.(all\|this\|weapon-type\|name-of-property`) | Text
-| Attack | `system.roll.(attack\|melee\|ranged).damage.all\|this\|weapon-type\|name-of-property`) | Text
-| Attack | `system.roll.(attack\|melee\|ranged).damage-advantage.(all\|this\|weapon-type\|name-of-property`) | adv: 1<br>dis: -1
-| Attack | `system.roll.(attack\|melee\|ranged).explode-damage-die.(all\|this\|weapon-type\|name-of-property`) | Number
-| Attack | `system.roll.(attack\|melee\|ranged).extra-damage-die.(all\|this\|weapon-type\|name-of-property`) | Number
-| Attack | `system.roll.(attack\|melee\|ranged).upgrade-damage-die.(all\|this\|weapon-type\|name-of-property`) | 4 to -4
-| Attack | `system.roll.(attack\|melee\|ranged).critical-multiplier.(all\|this\|weapon-type\|name-of-property`) | Number
-| Attack | `system.roll.(attack\|melee\|ranged).critical-success.(all\|this\|weapon-type\|name-of-property`) | Number
-| Attack | `system.roll.(attack\|melee\|ranged).critical-failure.(all\|this\|weapon-type\|name-of-property`) | Number
-| Class Ability | `system.roll.ability.advantage.(all\|name-of-ability`) | adv: 1<br>dis: -1
-| Class Ability | `system.roll.ability.bonus.(all\|name-of-ability`) | Text
-| Class Ability | `system.roll.damage.bonus.(all\|name-of-ability`) | Text
+| Attack | `system.roll.(attack\|melee\|ranged).advantage.(all\|this\|weapon-type\|name-of-property)` | adv: 1<br>dis: -1
+| Attack | `system.roll.(attack\|melee\|ranged).bonus.(all\|this\|weapon-type\|name-of-property)` | Text
+| Attack | `system.roll.(attack\|melee\|ranged).damage.all\|this\|weapon-type\|name-of-property)` | Text
+| Attack | `system.roll.(attack\|melee\|ranged).damage-advantage.(all\|this\|weapon-type\|name-of-property)` | adv: 1<br>dis: -1
+| Attack | `system.roll.(attack\|melee\|ranged).explode-damage-die.(all\|this\|weapon-type\|name-of-property)` | Number
+| Attack | `system.roll.(attack\|melee\|ranged).extra-damage-die.(all\|this\|weapon-type\|name-of-property)` | Number
+| Attack | `system.roll.(attack\|melee\|ranged).upgrade-damage-die.(all\|this\|weapon-type\|name-of-property)` | 4 to -4
+| Attack | `system.roll.(attack\|melee\|ranged).critical-multiplier.(all\|this\|weapon-type\|name-of-property)` | Number
+| Attack | `system.roll.(attack\|melee\|ranged).critical-success.(all\|this\|weapon-type\|name-of-property)` | Number
+| Attack | `system.roll.(attack\|melee\|ranged).critical-failure.(all\|this\|weapon-type\|name-of-property)` | Number
+| Class Ability | `system.roll.ability.advantage.(all\|name-of-ability)` | adv: 1<br>dis: -1
+| Class Ability | `system.roll.ability.bonus.(all\|name-of-ability)` | Text
+| Class Ability | `system.roll.damage.bonus.(all\|name-of-ability)` | Text
 | Class Talent | `system.bonus.backstabdice` | Number
 | HP | `system.roll.hp.advantage` | adv: 1<br>dis: -1
 | HP | `system.roll.hp.bonus` | Number
 | Initiative | `system.roll.initiative.advantage` | adv: 1<br>dis: -1
 | Initiative | `system.roll.initiative.bonus` | Number
-| Spell | `system.roll.spell.advantage.(all\|name-of-spell`) | adv: 1<br>dis: -1
-| Spell | `system.roll.spell.bonus.(all\|name-of-spell`) | Number
-| Spell | `system.roll.spell.damage.(all\|name-of-spell`) | Number
-| Stats | `system.roll.stat.advantage.(all\|str\|dex\|con\|int\|wis\|cha`) | Number
-| Stats | `system.roll.stat.bonus.(all\|str\|dex\|con\|int\|wis\|cha`) | Number
+| Spell | `system.roll.spell.advantage.(all\|name-of-spell)` | adv: 1<br>dis: -1
+| Spell | `system.roll.spell.bonus.(all\|name-of-spell)` | Number
+| Spell | `system.roll.spell.damage.(all\|name-of-spell)` | Number
+| Stats | `system.roll.stat.advantage.(all\|str\|dex\|con\|int\|wis\|cha)` | Number
+| Stats | `system.roll.stat.bonus.(all\|str\|dex\|con\|int\|wis\|cha)` | Number
 
 ## Properties List
 | Type | Property |
